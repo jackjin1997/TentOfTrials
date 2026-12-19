@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-19T13:20:16.465231+00:00",
+  "commit": "5ffe2443",
+  "diagnostic_logd": "diagnostic/build-5ffe2443.logd",
+  "diagnostic_logd_error": null,
+  "chunked": false,
+  "chunk_size_bytes": null,
+  "password": "a14548f5bcd2dfe53448",
+  "decrypt_command": "encryptly unpack diagnostic/build-5ffe2443.logd <outdir> --password a14548f5bcd2dfe53448",
+  "total_modules": 1,
+  "passed": 1,
+  "failed": 0,
+  "modules": [
+    {
+      "name": "compliance",
+      "status": "PASS",
+      "elapsed_seconds": 1.579,
+      "artifact": "/home/runner/work/TentOfTrials-issue13/TentOfTrials-issue13/compliance/build",
+      "output": "Note: ComplianceAuditor.java uses or overrides a deprecated API.\nNote: Recompile with -Xlint:deprecation for details."
+    }
+  ],
+  "pr_note": "Include the encrypted diagnostic logd artifact(s): diagnostic/build-5ffe2443.logd. The encrypted .logd is the required diagnostic content for PR review; this JSON file is metadata. Maintainers may ask you to remove these diagnostic artifacts before merging."
+}
